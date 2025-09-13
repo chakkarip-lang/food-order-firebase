@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ลูกค้า - ชายน้อยหมูกระทะ</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Firebase compat (ง่ายสำหรับเริ่มต้น) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+  <script defer src="firebase.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🍲 ชายน้อยหมูกระทะ — ลูกค้า</h1>
+    <div id="tableTag" class="pill muted">ยังไม่ได้ใส่เลขโต๊ะ</div>
+  </header>
+
+  <main>
+    <section id="tableGate">
+      <label for="tableNumber">เลขโต๊ะ</label>
+      <input type="number" id="tableNumber" placeholder="เช่น 1" />
+      <button id="btnSetTable">ยืนยันโต๊ะ</button>
+    </section>
+
+    <section class="menu" id="menu"></section>
+
+    <section class="cart">
+      <h3>🛒 ตะกร้า</h3>
+      <ul id="cartList"></ul>
+      <div class="cart-footer">
+        <div id="cartTotal">รวม: 0 บาท</div>
+        <button id="btnSubmit" class="primary">ส่งเข้าครัว</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

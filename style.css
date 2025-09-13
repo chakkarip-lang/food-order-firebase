@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+body{font-family:Tahoma,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#f7f7f8;color:#111}
+header{position:sticky;top:0;background:#ff4747;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px;z-index:10}
+h1{margin:0;font-size:20px}
+main{max-width:960px;margin:0 auto;padding:16px}
+#tableGate{display:flex;gap:8px;align-items:center;justify-content:center;margin:8px 0 16px}
+#tableGate input{width:120px;padding:8px 10px;border:1px solid #ddd;border-radius:8px}
+button{border:0;padding:10px 14px;border-radius:10px;cursor:pointer;background:#eaeaea}
+button.primary{background:#ff4747;color:#fff}
+button:disabled{opacity:.6;cursor:not-allowed}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:8px}
+.card{background:#fff;border:1px solid #eee;border-radius:14px;box-shadow:0 2px 6px rgba(0,0,0,.06);padding:12px;display:flex;flex-direction:column;gap:8px}
+.card h4{margin:0 0 4px}
+.card .price{font-weight:600}
+.card .qtyBar{display:flex;gap:8px;align-items:center;justify-content:center;margin-top:8px}
+.pill{padding:6px 10px;border-radius:999px;background:#fff;color:#111;border:1px solid rgba(255,255,255,.6);font-size:12px}
+.pill.muted{background:#fff;color:#333;border-color:#eee}
+.cart{position:sticky;bottom:0;background:#fff;border-top:1px solid #eee;padding:12px;border-radius:14px;margin-top:16px}
+#cartList{list-style:none;margin:0;padding:0;max-height:200px;overflow:auto;text-align:left}
+#cartList li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed #eee}
+.cart-footer{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.orders{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.order-card{background:#fff;border:1px solid #eee;border-radius:12px;padding:12px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.order-card h3{margin:0 0 8px}
+.order-card time{font-size:12px;color:#666}
+.order-items{margin:8px 0 0;padding-left:18px}
+.small{font-size:12px;color:#666}
